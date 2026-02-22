@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fleet Wash Club</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+body {
+    margin:0;
+    font-family:'Montserrat', sans-serif;
+    background:#0f0f0f;
+    color:white;
+}
+
+header {
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.hero {
+    text-align:center;
+    padding:100px 10%;
+}
+
+.hero h1 {
+    font-size:48px;
+    font-weight:800;
+}
+
+.hero p {
+    font-size:18px;
+    opacity:0.8;
+}
+
+.btn {
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#1e88e5;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover {
+    background:#f5b400;
+    color:black;
+}
+
+.section {
+    padding:80px 10%;
+    text-align:center;
+}
+
+.services {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+}
+
+.card {
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover {
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(30,136,229,0.3);
+}
+
+footer {
+    text-align:center;
+    padding:40px;
+    background:#111;
+    font-size:14px;
+    opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Fleet Wash Club" height="60">
+    <a href="#contact" class="btn">Get Quote</a>
+</header>
+
+<section class="hero">
+    <h1>Professional Fleet Washing Services</h1>
+    <p>We Keep Your Trucks Clean, Protected & Ready for Business.</p>
+    <a href="#contact" class="btn">Get a Free Quote</a>
+</section>
+
+<section class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Fleet Washing</h3>
+            <p>Complete exterior cleaning for commercial fleets.</p>
+        </div>
+        <div class="card">
+            <h3>Truck & Trailer Wash</h3>
+            <p>Deep cleaning for heavy-duty vehicles.</p>
+        </div>
+        <div class="card">
+            <h3>Mobile Pressure Washing</h3>
+            <p>We come to your yard or job site.</p>
+        </div>
+        <div class="card">
+            <h3>Monthly Maintenance</h3>
+            <p>Keep your fleet spotless year-round.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Keep Your Fleet Looking Professional</h2>
+    <p>Contact us today and get your custom quote.</p>
+    <a href="mailto:info@fleetwashclub.com" class="btn">Contact Us</a>
+</section>
+
+<footer>
+    © 2026 Fleet Wash Club | Vancouver, BC
+</footer>
+
+</body>
+</html>
